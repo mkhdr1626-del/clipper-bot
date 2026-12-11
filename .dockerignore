@@ -1,0 +1,7 @@
+out/
+__pycache__/
+*.pyc
+music_cc0/
+clipper_untuned_1080p.py
+HANDOFF.md
+music/
